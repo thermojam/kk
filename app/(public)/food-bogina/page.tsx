@@ -5,7 +5,6 @@ import { FoodBoginaProgram } from '@/components/food-bogina/FoodBoginaProgram';
 import { FoodBoginaIntro } from '@/components/food-bogina/FoodBoginaIntro';
 import { FoodBoginaFormat } from '@/components/food-bogina/FoodBoginaFormat';
 import { FoodBoginaAuthor } from '@/components/food-bogina/FoodBoginaAuthor';
-import { ContactCtaBanner } from '@/components/sections/ContactCtaBanner';
 import { foodBogina } from '@/content/food-bogina';
 
 export const metadata: Metadata = {
@@ -32,7 +31,6 @@ export default function FoodBoginaPage() {
             <FoodBoginaIntro />
             <FoodBoginaFormat />
             <FoodBoginaAuthor />
-            <ContactCtaBanner />
         </>
     );
 }
