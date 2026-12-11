@@ -1,8 +1,6 @@
 import { TelegramButton } from '@/components/ui/TelegramButton';
 import { TG_GOALS } from '@/lib/telegram';
-
-const OFFER_TG_TEXT =
-    'Здравствуйте, Ксения! Хочу обсудить свой запрос и начать с бесплатной консультации.';
+import { firstSessionOffer } from '@/content/home';
 
 export function Offer() {
     return (
@@ -12,17 +10,16 @@ export function Offer() {
                     Готова вернуться к себе?
                 </h2>
                 <p className="mt-5 max-w-2xl text-body text-neutral-700">
-                    Начни с бесплатного 20-минутного звонка. Расскажешь, что происходит — я отвечу,
-                    смогу ли помочь и как мы будем работать. Без обязательств и давления.
+                    {firstSessionOffer.summary}. {firstSessionOffer.description}
                 </p>
                 <TelegramButton
                     goal={TG_GOALS.offer}
-                    text={OFFER_TG_TEXT}
+                    text={firstSessionOffer.tgText}
                     variant="accent"
                     size="md"
                     className="mt-8 h-[52px] w-full sm:h-11 sm:w-auto"
                 >
-                    Обсудить мой запрос
+                    {firstSessionOffer.ctaLabel}
                 </TelegramButton>
                 <p className="mt-4 text-sm text-primary-500">Отвечаю лично, обычно в течение дня</p>
             </div>

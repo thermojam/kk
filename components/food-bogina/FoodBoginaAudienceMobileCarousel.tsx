@@ -10,7 +10,7 @@ export function FoodBoginaAudienceMobileCarousel({ items }: FoodBoginaAudienceMo
     return (
         <EmblaCarousel
             items={items}
-            renderItem={(item) => <FoodBoginaReasonCard item={item} />}
+            renderItem={(item, index) => <FoodBoginaReasonCard item={item} index={index} />}
             options={{ loop: false }}
             slidesPerView={{ base: 1 }}
             showArrows={false}

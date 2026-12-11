@@ -5,7 +5,6 @@ import { CourseAudience } from '@/components/course/CourseAudience';
 import { CourseProgram } from '@/components/course/CourseProgram';
 import { CoursePricing } from '@/components/course/CoursePricing';
 import { FAQ } from '@/components/sections/FAQ';
-import { ContactCtaBanner } from '@/components/sections/ContactCtaBanner';
 import { course } from '@/content/course';
 
 const DESCRIPTION =
@@ -35,7 +34,6 @@ export default function CoursePage() {
             <CourseProgram />
             <CoursePricing />
             <FAQ items={course.faq} />
-            <ContactCtaBanner />
         </>
     );
 }
