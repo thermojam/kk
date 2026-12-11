@@ -3,9 +3,7 @@ import { TG_GOALS } from '@/lib/telegram';
 import { HeroBackground } from '@/components/sections/HeroBackground';
 import { Button } from '@/components/ui/Button';
 import { ResponsiveImage } from '@/components/ui/ResponsiveImage';
-
-const HERO_TG_TEXT =
-    'Здравствуйте, Ксения! Пишу с сайта — хочу записаться на бесплатную консультацию.';
+import { firstSessionOffer } from '@/content/home';
 
 export function Hero() {
     return (
@@ -53,7 +51,7 @@ export function Hero() {
                     >
                         <TelegramButton
                             goal={TG_GOALS.hero}
-                            text={HERO_TG_TEXT}
+                            text={firstSessionOffer.tgText}
                             variant="accent"
                             size="lg"
                             className="w-full px-8 sm:w-auto"
@@ -74,7 +72,7 @@ export function Hero() {
                         className="hero-reveal -mt-2 font-sans text-[13px] text-white/50"
                         style={{ animationDelay: '0.3s' }}
                     >
-                        Первый шаг — бесплатная консультация 20 минут
+                        {firstSessionOffer.summary}
                     </p>
                 </div>
 
