@@ -120,12 +120,11 @@ export const cases: Case[] = [
 ];
 
 export const firstSessionOffer = {
-    summary: 'Первая сессия — 2 500 ₽ вместо 5 000 ₽',
+    summary: 'Первая сессия — 2 500 ₽',
     price: '2 500 ₽',
-    previousPrice: '5 000 ₽',
     description: 'Начни с первой сессии. Обсудим твой запрос и возможные дальнейшие шаги.',
     ctaLabel: 'Записаться на первую сессию',
-    tgText: 'Здравствуйте, Ксения! Хочу записаться на первую сессию за 2 500 ₽ вместо 5 000 ₽.',
+    tgText: 'Здравствуйте, Ксения! Хочу записаться на первую сессию за 2 500 ₽.',
 };
 
 export const services: Service[] = [
@@ -135,9 +134,7 @@ export const services: Service[] = [
         badge: 'Первый шаг',
         title: 'Первая сессия',
         description: firstSessionOffer.description,
-        prices: [
-            { value: firstSessionOffer.price, meta: `вместо ${firstSessionOffer.previousPrice}` },
-        ],
+        prices: [{ value: firstSessionOffer.price }],
         cta: {
             label: 'Записаться',
             tgGoal: TG_GOALS.serviceFirstSession,
