@@ -11,10 +11,26 @@ import { foodBogina } from '@/content/food-bogina';
  */
 export function FoodBoginaHero() {
     return (
-        <section className="relative isolate -mt-[72px] overflow-hidden rounded-b-[clamp(42px,7vw,72px)] bg-dark-gradient pt-[72px]">
+        <section className="relative isolate -mt-[72px] min-h-svh overflow-hidden rounded-b-[clamp(42px,7vw,72px)] bg-dark-gradient pt-[72px]">
             <DarkHeroBackground />
-            <div className="container-page relative z-10 grid items-center gap-10 pt-14 lg:grid-cols-[minmax(320px,0.62fr)_minmax(0,1fr)] lg:gap-8 lg:pt-16">
-                {/* Портрет только с десктопа — на мобильном он украл бы весь экран у оффера. */}
+            {/* На мобильном портрет остаётся фоном, как на странице курса.
+                Затемнение сохраняет читаемость текста и кнопок поверх фотографии. */}
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 lg:hidden">
+                <ResponsiveImage
+                    name="food-bogina"
+                    alt=""
+                    widths={[360, 500]}
+                    fallbackWidth={500}
+                    width={2131}
+                    height={3682}
+                    priority
+                    sizes="(min-width: 1024px) 420px, 100vw"
+                    className="absolute inset-x-0 bottom-0 h-[92%] w-full object-contain object-bottom"
+                />
+                <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(34,11,61,0)_0%,rgba(30,10,55,0.55)_40%,rgba(24,8,44,0.94)_72%,rgba(20,6,38,0.99)_100%)]" />
+            </div>
+            <div className="container-page relative z-10 grid min-h-[calc(100svh-72px)] items-center gap-10 pt-14 lg:grid-cols-[minmax(320px,0.62fr)_minmax(0,1fr)] lg:gap-8 lg:pt-16">
+                {/* С десктопа портрет занимает отдельную колонку и прижат к низу секции. */}
                 <div className="hidden h-full min-h-[520px] self-end lg:flex lg:items-end lg:justify-start">
                     <ResponsiveImage
                         name="food-bogina"
@@ -24,7 +40,7 @@ export function FoodBoginaHero() {
                         width={2131}
                         height={3682}
                         sizes="420px"
-                        className="h-auto max-h-[calc(100vh-72px)] w-full max-w-[420px] object-contain object-bottom"
+                        className="hidden h-auto max-h-[calc(100svh-72px)] w-full max-w-[420px] object-contain object-bottom lg:block"
                     />
                 </div>
 
