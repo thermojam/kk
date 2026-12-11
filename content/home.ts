@@ -154,6 +154,7 @@ export const services: Service[] = [
             tgGoal: TG_GOALS.serviceFood,
             tgText: 'Здравствуйте! Интересует консультация «Отношения с едой и телом».',
         },
+        featured: true,
     },
     {
         id: 'session',
@@ -236,7 +237,6 @@ export const services: Service[] = [
         cta: {
             label: 'Подробнее',
         },
-        featured: true,
     },
     {
         id: 'food-bogina',
