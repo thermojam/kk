@@ -132,6 +132,7 @@ export const services: Service[] = [
         image: 'service-free-consultation',
         badge: 'Первый шаг',
         title: 'Первая сессия',
+        subtitle: '«От запроса к первым шагам»',
         description: firstSessionOffer.description,
         prices: [{ value: firstSessionOffer.price }],
         cta: {
@@ -179,6 +180,7 @@ export const services: Service[] = [
         image: 'service-nutrition-psychosomatics',
         badge: 'Разовая',
         title: 'Консультация по нутрициологии',
+        subtitle: '«Питание в ритме твоей жизни»',
         description:
             'Питание, образ жизни и дефициты. Встреча продолжительностью 2 часа, план на месяц, ответы на вопросы в чате в течение 21 дня.',
         prices: [{ value: '10 000 ₽' }],
