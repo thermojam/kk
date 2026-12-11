@@ -80,21 +80,14 @@ export function ServiceCard({ item }: ServiceCardProps) {
                 )}
             </div>
 
-            <div
+            <p
                 className={cn(
-                    'text-body flex flex-1 flex-col gap-3',
+                    'text-body flex-1',
                     featured ? 'text-neutral-0/90' : 'text-neutral-700'
                 )}
             >
-                <p>{item.description}</p>
-                {item.includes && (
-                    <ul className="list-disc space-y-1 pl-5">
-                        {item.includes.map((included) => (
-                            <li key={included}>{included}</li>
-                        ))}
-                    </ul>
-                )}
-            </div>
+                {item.description}
+            </p>
 
             {showDisclaimerBeforePrices && item.disclaimer && (
                 <DisclaimerToggle text={item.disclaimer} />
