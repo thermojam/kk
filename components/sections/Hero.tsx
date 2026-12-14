@@ -67,13 +67,6 @@ export function Hero() {
                             Смотреть услуги
                         </Button>
                     </div>
-
-                    <p
-                        className="hero-reveal -mt-2 font-sans text-[13px] text-white/50"
-                        style={{ animationDelay: '0.3s' }}
-                    >
-                        {firstSessionOffer.summary}
-                    </p>
                 </div>
 
                 <div
