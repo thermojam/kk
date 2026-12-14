@@ -10,7 +10,7 @@ export function Offer() {
                     Готова вернуться к себе?
                 </h2>
                 <p className="mt-5 max-w-2xl text-body text-neutral-700">
-                    {firstSessionOffer.summary}. {firstSessionOffer.description}
+                    {firstSessionOffer.description}
                 </p>
                 <TelegramButton
                     goal={TG_GOALS.offer}
@@ -21,7 +21,6 @@ export function Offer() {
                 >
                     {firstSessionOffer.ctaLabel}
                 </TelegramButton>
-                <p className="mt-4 text-sm text-primary-500">Отвечаю лично, обычно в течение дня</p>
             </div>
         </section>
     );
